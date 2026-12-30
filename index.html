@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AM Automotive — A curated luxury and performance automotive showroom in Cairo, Egypt." />
+  <title>AM Automotive — Cairo Showroom</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="AM Automotive home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-am">AM</span>
+          <span class="brand-sub">Automotive</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#collection" class="nav-link">Collection</a></li>
+          <li><a href="#showroom" class="nav-link">Showroom</a></li>
+          <li>
+            <a href="tel:+201028242958" class="nav-link nav-cta nav-call">
+              <svg class="phone-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+              Call
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.google.com/maps/place/AM+Automotive/@30.1155816,31.3660662,19.4z/data=!4m6!3m5!1s0x1458176002fcb32d:0x8e86cf2ea6477ebb!8m2!3d30.1154613!4d31.3656265!16s%2Fg%2F11nv9vmb41"
+              class="nav-link nav-cta"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Directions
+              <span class="arrow-icon" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#collection" class="mobile-nav-link">Collection</a></li>
+          <li><a href="#showroom" class="mobile-nav-link">Showroom</a></li>
+          <li>
+            <a href="tel:+201028242958" class="mobile-nav-link mobile-nav-call">
+              <svg class="phone-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+              Call
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://www.google.com/maps/place/AM+Automotive/@30.1155816,31.3660662,19.4z/data=!4m6!3m5!1s0x1458176002fcb32d:0x8e86cf2ea6477ebb!8m2!3d30.1154613!4d31.3656265!16s%2Fg%2F11nv9vmb41"
+              class="mobile-nav-link mobile-nav-accent"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Directions ↗
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top" aria-label="AM Automotive Hero">
+      <div class="hero-media">
+        <video
+          class="hero-video"
+          id="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="https://images.unsplash.com/photo-1761138078611-77fd556d5d21?auto=format&fit=crop&w=1800&q=85"
+          aria-hidden="true"
+        >
+          <source src="assets/hero-video.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow hero-reveal">
+            <span class="accent-bar" aria-hidden="true"></span>
+            Cairo &middot; Egypt
+          </p>
+          <h1 class="hero-title hero-reveal">
+            Curated machines.<br />
+            Unmistakable presence.
+          </h1>
+          <p class="hero-lead hero-reveal">
+            A private showroom experience dedicated to performance and grand touring automobiles in Heliopolis.
+          </p>
+          <div class="hero-actions hero-reveal">
+            <a href="#collection" class="btn btn-primary">
+              Explore Cars
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </a>
+            <a href="#showroom" class="btn btn-ghost">
+              Visit Showroom
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-footer container" aria-hidden="true">
+        <span class="hero-coord">30.1155° N &nbsp; 31.3656° E</span>
+        <div class="scroll-indicator">
+          <span class="scroll-label">Scroll</span>
+          <span class="scroll-line"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Positioning Band -->
+    <section class="editorial-band promise-band" aria-labelledby="promise-heading">
+      <div class="logo-carousel" id="logo-carousel">
+        <div class="logo-carousel-viewport">
+          <div class="logo-carousel-track" id="logo-carousel-track">
+            <button type="button" class="logo-tile" aria-label="Mercedes-Benz"><img src="assets/logos/mercedes-benz.svg" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Rolls-Royce"><img class="logo-invert" src="assets/logos/rolls-royce.png" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="BMW"><img src="assets/logos/bmw.svg" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Lamborghini"><img src="assets/logos/lamborghini.webp" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Ferrari"><img src="assets/logos/ferrari.webp" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Bentley"><img class="logo-invert" src="assets/logos/bentley.webp" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Porsche"><img src="assets/logos/porsche.webp" alt="" width="120" height="120" loading="lazy"></button>
+            <button type="button" class="logo-tile" aria-label="Audi"><img src="assets/logos/audi.webp" alt="" width="120" height="120" loading="lazy"></button>
+          </div>
+        </div>
+      </div>
+      <div class="container promise-copy">
+        <h2 class="promise-heading" id="promise-heading">Our Promise</h2>
+        <p class="promise-text" id="promise-text">From personalized recommendations to effortless delivery, AM Automotive makes every step simple, transparent, and luxurious — redefining how premium car buying should feel for discerning drivers worldwide.</p>
+      </div>
+    </section>
+
+    <!-- Featured Vehicles Section -->
+    <section class="collection section" id="collection" aria-labelledby="collection-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">
+              <span class="accent-bar" aria-hidden="true"></span>
+              Selected Showcase
+            </p>
+            <h2 class="section-title" id="collection-heading">Featured Vehicles</h2>
+          </div>
+          <div class="sample-notice" role="note">
+            <span class="sample-dot" aria-hidden="true"></span>
+            <p>
+              <strong>Sample Inventory</strong> — Illustrative models displayed for preview only. No prices or live availability are listed.
+            </p>
+          </div>
+        </div>
+
+        <div class="vehicle-grid">
+          <!-- Vehicle 1 -->
+          <article class="vehicle-card reveal" data-vehicle-id="porsche-911-turbo-s">
+            <button type="button" class="vehicle-media-btn" data-open-modal="porsche-911-turbo-s" aria-label="Preview details for 2024 Porsche 911 Turbo S sample entry">
+              <div class="vehicle-media">
+                <img
+                  src="https://images.unsplash.com/photo-1594502184342-2e12f877aa73?auto=format&fit=crop&w=1200&q=85"
+                  alt="Silver Porsche 911 Turbo S coupe parked outdoors under overcast skies"
+                  class="vehicle-img vehicle-img-porsche"
+                  loading="lazy"
+                />
+                <span class="sample-tag">Sample</span>
+              </div>
+            </button>
+            <div class="vehicle-body">
+              <div class="vehicle-meta">
+                <span class="vehicle-year">2024</span>
+                <span class="meta-divider" aria-hidden="true">/</span>
+                <span class="vehicle-category">Grand Touring Coupe</span>
+              </div>
+              <h3 class="vehicle-name">Porsche 911 Turbo S</h3>
+              <div class="vehicle-footer">
+                <span class="vehicle-status">Sample Inventory</span>
+                <button type="button" class="card-action" data-open-modal="porsche-911-turbo-s">
+                  View Profile <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vehicle 2 -->
+          <article class="vehicle-card reveal" data-vehicle-id="mercedes-amg-gt">
+            <button type="button" class="vehicle-media-btn" data-open-modal="mercedes-amg-gt" aria-label="Preview details for 2022 Mercedes-AMG GT Black Series sample entry">
+              <div class="vehicle-media">
+                <img
+                  src="https://images.unsplash.com/photo-1627440829335-b42fba2a15dd?auto=format&fit=crop&w=1200&q=85"
+                  alt="Matte black Mercedes-AMG GT sports car front profile against concrete silos"
+                  class="vehicle-img vehicle-img-amg"
+                  loading="lazy"
+                />
+                <span class="sample-tag">Sample</span>
+              </div>
+            </button>
+            <div class="vehicle-body">
+              <div class="vehicle-meta">
+                <span class="vehicle-year">2022</span>
+                <span class="meta-divider" aria-hidden="true">/</span>
+                <span class="vehicle-category">Track Coupe</span>
+              </div>
+              <h3 class="vehicle-name">Mercedes-AMG GT Black Series</h3>
+              <div class="vehicle-footer">
+                <span class="vehicle-status">Sample Inventory</span>
+                <button type="button" class="card-action" data-open-modal="mercedes-amg-gt">
+                  View Profile <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Vehicle 3 -->
+          <article class="vehicle-card reveal" data-vehicle-id="bmw-m4-competition">
+            <button type="button" class="vehicle-media-btn" data-open-modal="bmw-m4-competition" aria-label="Preview details for 2024 BMW M4 Competition sample entry">
+              <div class="vehicle-media">
+                <img
+                  src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=1200&q=85"
+                  alt="Red BMW M4 Competition coupe parked outside a modern glass showroom"
+                  class="vehicle-img vehicle-img-bmw"
+                  loading="lazy"
+                />
+                <span class="sample-tag">Sample</span>
+              </div>
+            </button>
+            <div class="vehicle-body">
+              <div class="vehicle-meta">
+                <span class="vehicle-year">2024</span>
+                <span class="meta-divider" aria-hidden="true">/</span>
+                <span class="vehicle-category">Performance Coupe</span>
+              </div>
+              <h3 class="vehicle-name">BMW M4 Competition</h3>
+              <div class="vehicle-footer">
+                <span class="vehicle-status">Sample Inventory</span>
+                <button type="button" class="card-action" data-open-modal="bmw-m4-competition">
+                  View Profile <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact Showroom / Contact Section -->
+    <section class="showroom section" id="showroom" aria-labelledby="showroom-heading">
+      <div class="container container-wide">
+        <div class="showroom-shell reveal">
+          <div class="showroom-info">
+            <p class="eyebrow">
+              <span class="accent-bar" aria-hidden="true"></span>
+              Location &amp; Contact
+            </p>
+            <h2 class="section-title showroom-title" id="showroom-heading">Visit the Showroom</h2>
+            <p class="showroom-address" id="showroom-address">
+              Inside Chillout Auto Service, Gate 7, Abdel Hamid Badawy Extension, opposite the Military Academy, Cairo, Egypt.
+            </p>
+
+            <div class="showroom-meta">
+              <div class="meta-item">
+                <span class="meta-label">District</span>
+                <span class="meta-value">Abdel Hamid Badawy, Cairo</span>
+              </div>
+              <div class="meta-item">
+                <span class="meta-label">Landmark</span>
+                <span class="meta-value">Opposite the Military Academy</span>
+              </div>
+            </div>
+
+            <div class="showroom-actions">
+              <a
+                href="https://www.google.com/maps/place/AM+Automotive/@30.1155816,31.3660662,19.4z/data=!4m6!3m5!1s0x1458176002fcb32d:0x8e86cf2ea6477ebb!8m2!3d30.1154613!4d31.3656265!16s%2Fg%2F11nv9vmb41"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get Directions
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="btn btn-outline" id="copy-address-btn">
+                Copy Address
+              </button>
+            </div>
+            <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <!-- Auto-Cycling Showroom Location Card -->
+          <a
+            href="https://www.google.com/maps/place/AM+Automotive/@30.1155816,31.3660662,19.4z/data=!4m6!3m5!1s0x1458176002fcb32d:0x8e86cf2ea6477ebb!8m2!3d30.1154613!4d31.3656265!16s%2Fg%2F11nv9vmb41"
+            class="location-card"
+            id="showroom-showcase"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="AM Automotive showroom photos — open location in Google Maps"
+          >
+            <div class="showcase-slides" aria-live="off">
+              <img
+                src="assets/first.jpg"
+                alt="AM Automotive showroom exterior illuminated at night with two Mercedes vehicles displayed inside"
+                class="showcase-slide showcase-slide-1 is-active"
+              />
+              <img
+                src="assets/secand.jpg"
+                alt="Red Porsche 911 convertible and grey SUV parked on the red carpet outside AM Automotive"
+                class="showcase-slide showcase-slide-2"
+              />
+              <img
+                src="assets/third.jpg"
+                alt="AM Automotive storefront displaying luxury sedans out front at night"
+                class="showcase-slide showcase-slide-3"
+              />
+              <img
+                src="assets/fourth.jpg"
+                alt="Black BMW and white Maserati parked in front of AM Automotive at night"
+                class="showcase-slide showcase-slide-4"
+              />
+            </div>
+
+            <div class="showcase-progress-wrap" aria-hidden="true">
+              <div class="showcase-progress">
+                <span class="progress-seg is-active"><span class="progress-fill"></span></span>
+                <span class="progress-seg"><span class="progress-fill"></span></span>
+                <span class="progress-seg"><span class="progress-fill"></span></span>
+                <span class="progress-seg"><span class="progress-fill"></span></span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">
+            <span class="brand-am">AM</span>
+            <span class="brand-sub">Automotive</span>
+          </span>
+        </a>
+        <p class="footer-note">Sample inventory presented for showcase purposes only.</p>
+      </div>
+
+      <div class="footer-right">
+        <a href="#collection" class="footer-link">Collection</a>
+        <a href="#showroom" class="footer-link">Showroom</a>
+        <span class="footer-copy">&copy; 2026 AM Automotive</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Vehicle Preview Modal -->
+  <div class="modal-backdrop" id="vehicle-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close vehicle profile">
+        <span aria-hidden="true">&times;</span>
+      </button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <div class="modal-main-frame">
+            <img id="modal-img" src="" alt="" class="modal-img" />
+            <button type="button" class="modal-nav-btn modal-nav-prev" id="modal-prev" aria-label="Previous photo" hidden>&#8249;</button>
+            <button type="button" class="modal-nav-btn modal-nav-next" id="modal-next" aria-label="Next photo" hidden>&#8250;</button>
+          </div>
+        </div>
+        <div class="modal-body">
+         <div class="modal-details" id="modal-details">
+          <p class="eyebrow">
+            <span class="accent-bar" aria-hidden="true"></span>
+            Sample Inventory Entry
+          </p>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+          <p class="modal-disclaimer">
+            This vehicle is shown as an editorial sample only. No pricing, reservation, or live showroom availability is represented.
+          </p>
+          <dl class="modal-specs" id="modal-specs"></dl>
+          <div class="modal-thumbs" id="modal-thumbs" role="group" aria-label="Car photos" hidden></div>
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-ask">Ask About This Car</button>
+            <a class="btn btn-outline" id="modal-watch" href="#" target="_blank" rel="noopener noreferrer" hidden>▶ Watch Video</a>
+            <button type="button" class="btn btn-outline" id="modal-dismiss">Close</button>
+          </div>
+         </div>
+
+         <form class="enquiry-form" id="enquiry-form" novalidate hidden>
+          <p class="eyebrow">
+            <span class="accent-bar" aria-hidden="true"></span>
+            Ask About This Car
+          </p>
+          <h3 class="modal-title enquiry-title">Send an enquiry</h3>
+
+          <div class="enquiry-field">
+            <label for="enquiry-name">Full name</label>
+            <input id="enquiry-name" name="name" type="text" autocomplete="name" required aria-describedby="enquiry-name-error" />
+            <p class="enquiry-error" id="enquiry-name-error" hidden>Please enter your full name.</p>
+          </div>
+
+          <div class="enquiry-field">
+            <label for="enquiry-phone">Phone number</label>
+            <input id="enquiry-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="01012345678" required aria-describedby="enquiry-phone-error" />
+            <p class="enquiry-error" id="enquiry-phone-error" hidden>Please enter a valid Egyptian mobile number, e.g. 01012345678.</p>
+          </div>
+
+          <div class="enquiry-field">
+            <label for="enquiry-car">Car of interest</label>
+            <input id="enquiry-car" name="car" type="text" />
+          </div>
+
+          <div class="enquiry-field">
+            <label for="enquiry-other-car">Another car you like <span class="enquiry-optional">(optional)</span></label>
+            <input id="enquiry-other-car" name="otherCar" type="text" />
+          </div>
+
+          <div class="enquiry-field">
+            <label for="enquiry-type">Inquiry type</label>
+            <select id="enquiry-type" name="inquiryType">
+              <option>Price</option>
+              <option>Availability</option>
+              <option>Visit the showroom</option>
+              <option>Financing</option>
+              <option>Trade-in</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="enquiry-field">
+            <label for="enquiry-question">Your question <span class="enquiry-optional">(optional)</span></label>
+            <textarea id="enquiry-question" name="question" rows="3"></textarea>
+          </div>
+
+          <div class="modal-actions enquiry-actions">
+            <button type="submit" class="btn btn-primary" id="enquiry-send">Send on WhatsApp</button>
+            <button type="button" class="btn btn-outline" id="enquiry-back">Back to details</button>
+          </div>
+          <p class="enquiry-note">WhatsApp will open. Press send there to deliver your message.</p>
+         </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- All-photos gallery -->
+  <div class="photo-gallery" id="photo-gallery" role="dialog" aria-modal="true" aria-label="All car photos" hidden>
+    <div class="photo-gallery-frame">
+      <img id="gallery-img" src="" alt="" />
+    </div>
+    <p class="photo-gallery-counter" id="gallery-counter" aria-live="polite"></p>
+    <div class="photo-gallery-controls">
+      <button type="button" class="btn btn-outline" id="gallery-prev">← Previous</button>
+      <button type="button" class="btn btn-outline" id="gallery-close">Close</button>
+      <button type="button" class="btn btn-outline" id="gallery-next">Next →</button>
+    </div>
+  </div>
+
+  <!-- Floating social buttons -->
+  <nav class="social-float" aria-label="AM Automotive on social media">
+    <a class="social-float-btn" href="https://www.tiktok.com/@am.automotive1" target="_blank" rel="noopener noreferrer" aria-label="AM Automotive on TikTok" title="TikTok"><img src="assets/tiktok-icon.png" alt="" width="22" height="22" aria-hidden="true">
+    </a>
+    <a class="social-float-btn" href="https://www.instagram.com/am_automotive.eg/" target="_blank" rel="noopener noreferrer" aria-label="AM Automotive on Instagram" title="Instagram">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.35" cy="6.65" r="0.6" fill="currentColor" stroke="none"/></svg>
+    </a>
+    <a class="social-float-btn" href="https://wa.me/201028242958" target="_blank" rel="noopener noreferrer" aria-label="Chat with AM Automotive on WhatsApp" title="WhatsApp">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.04 2a9.9 9.9 0 0 0-8.42 15.24L2 22l4.9-1.55A9.9 9.9 0 1 0 12.04 2zm0 18.1a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.98.99-3.03-.2-.31a8.2 8.2 0 1 1 6.8 3.69zm4.5-6.14c-.25-.12-1.46-.72-1.68-.8-.23-.09-.4-.13-.56.12-.17.25-.64.8-.78.97-.14.16-.29.18-.54.06a6.7 6.7 0 0 1-3.35-2.93c-.25-.43.25-.4.72-1.34.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.75.59.25 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.11-.22-.17-.47-.29z"/></svg>
+    </a>
+  </nav>
+
+  <script src="script.js?v=3"></script>
+  <script src="inventory-local.js?v=4"></script>
+  <script src="inventory-public.js?v=4"></script>
+  <script src="enquiry.js"></script>
+  <script src="logo-carousel.js?v=3"></script>
+</body>
+</html>

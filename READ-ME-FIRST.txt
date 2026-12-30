@@ -1,0 +1,18 @@
+AM AUTOMOTIVE - DUAL-FORMAT CROPPER TEST
+
+1. Extract the zip, double-click START-TESTING-WINDOWS.bat (keep black window open).
+   It opens http://localhost:8117/manage.html
+   NOTE: new port = fresh browser storage, so sample cars show first.
+2. Add a car, add a photo from your device, then CLICK the photo thumbnail.
+3. Cropper opens: SHOWROOM CARD tab (landscape frame). Drag the image,
+   scroll the mouse wheel or use the zoom slider. The shaded area is outside the crop.
+4. Switch to VEHICLE PROFILE (portrait frame), drag/zoom differently.
+   Switch back - your card crop must be exactly as you left it.
+5. Click Save in the cropper, then Save changes on the car.
+6. Open http://localhost:8117/ - the card shows the landscape crop;
+   click View Profile - the popup shows the portrait crop.
+7. Reopen the photo in manage: both crops are restored. Cancel discards changes.
+
+Note: each cropped photo now stores the original + 2 cropped copies,
+so browser storage fills faster. If it fills, you get a clear error
+and your previously saved cars stay unchanged.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Manage Cars — AM Automotive (Local Test)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="manage.css?v=4" />
+</head>
+<body>
+  <header class="manage-header">
+    <div class="wrap header-row">
+      <div>
+        <p class="brand"><span class="brand-am">AM</span> Automotive</p>
+        <h1>Manage cars</h1>
+      </div>
+      <a class="btn btn-ghost" href="index.html">View website</a>
+    </div>
+    <div class="wrap">
+      <p class="local-note" role="note">
+        <strong>Saved in this browser only.</strong>
+        Local test page — no account, no server. Cars and photos you save here
+        stay on this device and browser, and preview on the homepage in this browser.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap manage-main">
+    <p id="message" class="message" role="status" aria-live="polite" hidden></p>
+
+    <section class="panel" aria-labelledby="list-heading">
+      <div class="panel-head">
+        <h2 id="list-heading">Your cars</h2>
+        <button type="button" id="add-car" class="btn btn-primary btn-large">+ Add car</button>
+      </div>
+      <p id="list-loading" class="muted">Loading cars…</p>
+      <p id="list-empty" class="muted" hidden>No cars yet. Tap “Add car” to create your first one.</p>
+      <ul id="car-list" class="car-list"></ul>
+    </section>
+
+    <section class="panel" id="editor-panel" aria-labelledby="editor-heading" hidden>
+      <div class="panel-head">
+        <h2 id="editor-heading">Edit car</h2>
+        <span id="dirty-flag" class="dirty-flag" hidden>Unsaved changes</span>
+      </div>
+
+      <form id="car-form" novalidate>
+        <label class="field">
+          <span>Title *</span>
+          <input type="text" id="f-title" autocomplete="off" placeholder="e.g. Porsche 911 Turbo S" required />
+        </label>
+
+        <div class="grid-2">
+          <label class="field">
+            <span>Make *</span>
+            <input type="text" id="f-make" autocomplete="off" placeholder="e.g. Porsche" required />
+          </label>
+          <label class="field">
+            <span>Model *</span>
+            <input type="text" id="f-model" autocomplete="off" placeholder="e.g. 911 Turbo S" required />
+          </label>
+        </div>
+
+        <div class="grid-2">
+          <label class="field">
+            <span>Year *</span>
+            <input type="number" id="f-year" inputmode="numeric" min="1950" max="2100" step="1" placeholder="2024" required />
+          </label>
+          <label class="field">
+            <span>Status</span>
+            <select id="f-status">
+              <option value="draft">Draft (hidden from homepage)</option>
+              <option value="available">Available</option>
+              <option value="reserved">Reserved</option>
+              <option value="sold">Sold</option>
+            </select>
+          </label>
+        </div>
+
+        <label class="field">
+          <span>Price (EGP) — leave empty for “Ask for price”</span>
+          <input type="number" id="f-price" inputmode="numeric" min="0" step="1" placeholder="Ask for price" />
+        </label>
+
+        <label class="field">
+          <span>Description</span>
+          <textarea id="f-description" rows="4" placeholder="Colour, mileage, condition, options…"></textarea>
+        </label>
+
+        <label class="field">
+          <span>Video link (optional)</span>
+          <input type="url" id="f-video" autocomplete="off" inputmode="url"
+                 placeholder="https://www.youtube.com/watch?v=…" />
+          <span class="muted small">YouTube, Instagram or TikTok. Must start with https:// — a “Watch Video” button will show in the car popup.</span>
+        </label>
+
+        <fieldset class="field photos-field">
+          <legend>Photos</legend>
+          <p class="muted small">The first photo is the main photo. Click a photo to crop it for the showroom card and the vehicle profile — drag and zoom inside the frame. Status badges show Original, Card, and Profile availability. Use ↑ ↓ to reorder, or “Make main”.</p>
+          <div id="photo-list" class="photo-list"></div>
+          <label class="btn btn-outline btn-large photo-picker">
+            Add photos from device
+            <input type="file" id="f-photos" accept="image/*" multiple hidden />
+          </label>
+          <p id="photo-status" class="muted small" aria-live="polite"></p>
+        </fieldset>
+
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+
+        <div class="actions">
+          <button type="submit" class="btn btn-primary btn-large">Save changes</button>
+          <button type="button" id="cancel-edit" class="btn btn-ghost btn-large">Cancel</button>
+        </div>
+        <div class="actions danger-row">
+          <button type="button" id="delete-car" class="btn btn-danger">Delete this car</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+
+  <div class="cropper-modal" id="cropper-modal" role="dialog" aria-modal="true" aria-labelledby="cropper-title" hidden>
+    <div class="cropper-panel">
+      <h2 class="cropper-title" id="cropper-title">Crop photo</h2>
+      <div class="cropper-tabs" role="tablist" aria-label="Crop format">
+        <button type="button" class="cropper-tab is-active" role="tab" data-format="card" aria-selected="true">SHOWROOM CARD</button>
+        <button type="button" class="cropper-tab" role="tab" data-format="profile" aria-selected="false" tabindex="-1">VEHICLE PROFILE</button>
+      </div>
+      <div class="cropper-stage" aria-label="Drag the image to position it inside the frame. Scroll or pinch to zoom.">
+        <img class="cropper-img" alt="" draggable="false" />
+        <div class="cropper-frame" aria-hidden="true"></div>
+      </div>
+      <label class="cropper-zoom-row">
+        <span>Zoom</span>
+        <input type="range" class="cropper-zoom" min="1" max="3" step="0.01" value="1" aria-label="Zoom" />
+      </label>
+      <p class="cropper-error form-error" role="alert" hidden></p>
+      <div class="cropper-actions">
+        <button type="button" class="btn btn-outline cropper-reset" aria-label="Reset current crop format to default">Reset</button>
+        <div class="cropper-actions-right">
+          <button type="button" class="btn btn-ghost btn-large cropper-cancel">Cancel</button>
+          <button type="button" class="btn btn-primary btn-large cropper-save">Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="inventory-local.js?v=4"></script>
+  <script src="cropper.js?v=4"></script>
+  <script src="manage.js?v=4"></script>
+</body>
+</html>
